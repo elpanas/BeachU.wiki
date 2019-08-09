@@ -4,7 +4,7 @@ I messaggi da inviare per mezzo di una richiesta HTTP sono costituiti da:
 * **parse_mode**: è il tipo di formattazione del testo
 * **reply_markup**: contiene una stringa in formato json che in questa app rappresenta un menu (normale o inline)
 
-In BeachU i messaggi vengono composti dalla funzione _creaMsg_
+In BeachU i messaggi vengono composti dalla funzione _creaMsg()_
 
 <pre>
 function creaMsg($chatid,$text,$markup) {
