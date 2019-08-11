@@ -47,7 +47,7 @@ $psw = hash('sha1',str_replace('/','',$password)); // codifica la password in sh
 $query = "SELECT * FROM utenti WHERE id = $idu AND password = '$psw'";
 </pre>
 
-## Altri sistemi di sicurezza
+## Altri accorgimenti
 
 **Prevenzione da SQL Injections**
 
