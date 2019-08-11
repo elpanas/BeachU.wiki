@@ -2,11 +2,11 @@
 
 #### Approfondimenti sul codice
 
-* [HTTP Requests](https://github.com/elpanas/BeachU/wiki/HTTP-Requests)
-* [Menus-(Keyboard-e-Inline)](https://github.com/elpanas/BeachU/wiki/Menus-(Keyboard-e-Inline))
-* [Sicurezza](https://github.com/elpanas/BeachU/wiki/Sicurezza)
-* [Autenticazione I](https://github.com/elpanas/BeachU/wiki/Autenticazione-I)
-* [Autenticazione II](https://github.com/elpanas/BeachU/wiki/Autenticazione-II)
-* [API Mapbox](https://github.com/elpanas/BeachU/wiki/API-Mapbox)
+* **[HTTP Requests](https://github.com/elpanas/BeachU/wiki/HTTP-Requests)**
+* **[Menus-(Keyboard-e-Inline)](https://github.com/elpanas/BeachU/wiki/Menus-(Keyboard-e-Inline))**
+* **[Sicurezza](https://github.com/elpanas/BeachU/wiki/Sicurezza)**
+* **[Autenticazione I](https://github.com/elpanas/BeachU/wiki/Autenticazione-I)**
+* **[Autenticazione II](https://github.com/elpanas/BeachU/wiki/Autenticazione-II)**
+* **[API Mapbox](https://github.com/elpanas/BeachU/wiki/API-Mapbox)**
 
 #### Esempi di utilizzo
