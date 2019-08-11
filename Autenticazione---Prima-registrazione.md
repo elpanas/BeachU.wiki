@@ -1,3 +1,4 @@
+# Prima registrazione
 Appena l'utente invia il comando /preferiti:
 1. l'API verifica la presenza di un record nella tabella sessione con la funzione _controllaSessione()_
 <pre>
