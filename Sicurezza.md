@@ -4,15 +4,16 @@ Vediamone alcuni esempi presi direttamente dal codice
 
 **HTTP Request**
 
-Il protocollo è https (livello applicazione)
+Il protocollo è https
 
 <pre>
-define('API_URL', '**https**://api.telegram.org/bot'.BOT_TOKEN.'/');
-define('MAPBOX_URL', '**https**://api.mapbox.com/geocoding/v5/mapbox.places/');
+define('API_URL', 'https://api.telegram.org/bot'.getenv("BOT_TOKEN").'/');
+define('MAPBOX_URL', 'https://api.mapbox.com/geocoding/v5/mapbox.places/');
 </pre>
 
 **Connessione al database MySQL su Heroku**
-In questo caso la connessione è codificata con SSL (livello di trasporto) utilizzando dei certificati ad hoc
+
+In questo caso la connessione è codificata con SSL utilizzando dei certificati ad hoc
 <pre>
 $db = mysqli_init();
 if (!$db)
@@ -28,12 +29,28 @@ if(!$db->real_connect(HOSTNAME,USERNAME,PASSWORD,DATABASE_NAME,3306,null,MYSQLI_
 
 ---
 
-## Restrizione degli URLs
-Potrebbero accedere ai servizi altri siti non autorizzati, ammesso che abbiano il token. Per evitare questa eventualità, l'url del sito dove risiede BeachU (heroku) è stato inserito in una white list degli url autorizzati direttamente sul sito dell'api. Significa che l'API esterna NON accetterà richieste HTTP proventienti da altri siti, pur possedendo il token.
+## Protezione dati sensibili
+**Variabili d'ambiente**
 
----
+Le API Key sono state inserite in variabili ambientali e richiamate al bisogno dalla funzione getenv(), fornita dal framework PHP.
 
-## Prevenzione da SQL Injections
+<pre>
+define('API_URL', 'https://api.telegram.org/bot'.getenv("BOT_TOKEN").'/');
+</pre>
+
+**Codifica delle password**
+
+Le password vengono codificate con codifica hash e algoritmo sha1:
+
+<pre>
+$psw = hash('sha1',str_replace('/','',$password)); // codifica la password in sha1
+$query = "SELECT * FROM utenti WHERE id = $idu AND password = '$psw'";
+</pre>
+
+## Altri sistemi di sicurezza
+
+**Prevenzione da SQL Injections**
+
 Utilizzando la funzione PHP real_escape_string(), si evita che venga eseguito del codice malevolo
 
 <pre>
@@ -55,3 +72,6 @@ function controllaPreferito($db,$ids,$user) {
     return $esito;
 }
 </pre>
+**Restrizione degli URLs per l'API Mapbox**
+
+Al servizio mapbox potrebbero accedere altri siti non autorizzati, ammesso che abbiano il token. Per evitare questa eventualità, l'url del sito dove risiede BeachU (heroku) è stato inserito in una white list degli url autorizzati direttamente sul sito dell'api. Significa che l'API esterna NON accetterà richieste HTTP proventienti da altri siti, pur possedendo il token.
