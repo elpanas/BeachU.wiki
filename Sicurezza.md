@@ -51,7 +51,7 @@ $query = "SELECT * FROM utenti WHERE id = $idu AND password = '$psw'";
 
 **Prevenzione da SQL Injections**
 
-Utilizzando la funzione PHP real_escape_string(), si evita che venga eseguito del codice malevolo
+Utilizzando la funzione PHP _real_escape_string()_, si evita che venga eseguito del codice malevolo
 
 <pre>
 function controllaPreferito($db,$ids,$user) {
