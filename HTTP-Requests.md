@@ -7,7 +7,9 @@ I messaggi da inviare per mezzo di una richiesta HTTP sono costituiti da:
 In BeachU i messaggi vengono composti dalla funzione _creaMsg()_
 
 <pre>
-function creaMsg($chatid,$text,$markup) {
+function creaMsg($chatid,   // input: id della chat
+                 $text,     // input: testo del messaggio
+                 $markup) { // input: menu allegato al messaggio
 	if($markup != null)
 		$data = array(
 				'text' => $text,
@@ -20,14 +22,17 @@ function creaMsg($chatid,$text,$markup) {
 				'chat_id' => $chatid,
 				'parse_mode' => 'html');
 	
-	return $data;
+	return $data; // output: dati da allegare al messaggio
 }
 </pre>
 
 e inviati dalla funzione _inviaMsg()_ 
 
 <pre>
-function inviaMsg($data,$url,$post) {	
+function inviaMsg($data,        // input: dati allegati al messaggio
+                  $url,         // input: indirizzo di destinazione (bot Telegram)
+                  $post) {      // input: se è true usa il metodo POST altrimenti GET
+                      
 	
 	//  inizializza l'oggetto connessione
 	$ch = curl_init();
@@ -38,8 +43,9 @@ function inviaMsg($data,$url,$post) {
 		//  imposta il metodo come POST
 		curl_setopt($ch, CURLOPT_POST, count($data));
 		//  campi della richiesta POST
-		curl_setopt($ch, CURLOPT_POSTFIELDS, $data);
+		curl_setopt($ch, CURLOPT_POSTFIELDS, $data);       
 	}
+
 	//  accetta la risposta
 	curl_setopt($ch, CURLOPT_RETURNTRANSFER, 1);
 	//  esegue la richiesta POST
@@ -47,7 +53,7 @@ function inviaMsg($data,$url,$post) {
 	//  chiude la connessione
 	curl_close($ch);
 	
-	return $result;
+	return $result; // output: risposta del destinatario
 }
 </pre>
 
