@@ -1,6 +1,6 @@
 Nel caso l'utente scelga di inviare la posizione, il web service riceverà un messaggio in formato json uguale ai precedenti, ma con in più le coordinate.
 
-Dopo aver effettuato la conversione con json_decode(), memorizza i valori di latitudine e longitudine
+Dopo aver effettuato la conversione con _json_decode()_, memorizza i valori di latitudine e longitudine
 
 <pre>
 $longitudine = isset($content["message"]["location"]["longitude"]) ? $content["message"]["location"]["longitude"] : '';
