@@ -10,3 +10,5 @@
 * **[API Mapbox](https://github.com/elpanas/BeachU/wiki/API-Mapbox)**
 
 #### Esempi di utilizzo
+
+* **[Primo avvio](https://github.com/elpanas/BeachU/wiki/Primo-avvio)**
