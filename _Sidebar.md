@@ -12,3 +12,4 @@
 #### Esempi di utilizzo
 
 * **[Primo avvio](https://github.com/elpanas/BeachU/wiki/Primo-avvio)**
+* **[Ricerca per località](https://github.com/elpanas/BeachU/wiki/Ricerca-per-localit%C3%A0)**
