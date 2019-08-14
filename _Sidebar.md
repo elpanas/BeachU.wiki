@@ -13,3 +13,6 @@
 
 * **[Primo avvio](https://github.com/elpanas/BeachU/wiki/Primo-avvio)**
 * **[Ricerca per località](https://github.com/elpanas/BeachU/wiki/Ricerca-per-localit%C3%A0)**
+* **[Ricerca per posizione](https://github.com/elpanas/BeachU/wiki/Ricerca-per-posizione)**
+* **[Preferiti e Login](https://github.com/elpanas/BeachU/wiki/Preferiti-e-Login)**
+* **[Reset della password](https://github.com/elpanas/BeachU/wiki/Reset-della-password)**
