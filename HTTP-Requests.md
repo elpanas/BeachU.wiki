@@ -57,4 +57,4 @@ function inviaMsg($data,        // input: dati allegati al messaggio
 }
 </pre>
 
-La risposta alla richiesta viene memorizzata nella variabile $result. Quasi sempre la risposta è una richiesta HTTP che contiene un file json, il quale viene decodificato per mezzo della funzione json_decode(), che lo converte in un array associativo.
+La risposta alla richiesta viene memorizzata nella variabile $result. Quasi sempre la risposta è una richiesta HTTP che contiene un file json, il quale viene decodificato per mezzo della funzione `json_decode()`, che lo converte in un array associativo.
