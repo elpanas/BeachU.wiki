@@ -2,7 +2,7 @@
 
 L'autenticazione di BeachU si basa su un meccanismo a sessioni, scaduta la quale il bot chiederà nuovamente il reinserimento della password.
 
-Appena l'utente interagisce con i preferiti (cliccanto su <code>/preferiti</code> oppure su <code>Aggiungi ai preferiti</code>):
+Appena l'utente interagisce con i preferiti (cliccando sul comando `/preferiti` oppure sul bottone `Aggiungi ai preferiti`):
 1. L'API invoca la funzione _aggiornaSessione()_ che verifica se la sessione di un utente è scaduta.
 <pre>
 function aggiornaSessione($db,       // input: oggetto per comunicare col database
