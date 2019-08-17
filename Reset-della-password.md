@@ -5,10 +5,6 @@ Inviando `/reset`, il sistema chiede una conferma con il solito bottone.
 
 <p align="center">[[https://github.com/elpanas/BeachU/blob/master/images/12.png|height=400px]]</p>
 
-Clicchiamo sul bottone...
+Clicchiamo sul bottone e inseriamo una nuova password
 
 <p align="center">[[https://github.com/elpanas/BeachU/blob/master/images/13.png|height=400px]]</p>
-
-...e inseriamo una nuova password
-
-<p align="center">[[https://github.com/elpanas/BeachU/blob/master/images/14.png|height=400px]]</p>
